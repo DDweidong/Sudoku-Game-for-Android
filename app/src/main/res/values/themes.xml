@@ -1,0 +1,23 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Sudoku" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="buttonStyle">@style/NoDefaultButton</item>
+        <item name="android:buttonStyle">@style/NoDefaultButton</item>
+        <item name="materialButtonStyle">@style/NoDefaultButton</item>
+        <!-- 主色调 -->
+        <item name="colorPrimary">#2196F3</item>
+        <item name="colorPrimaryDark">#1976D2</item>
+        <item name="colorAccent">#2196F3</item>
+    </style>
+
+    <style name="Theme.Sudoku" parent="Base.Theme.Sudoku" />
+
+    <style name="NoDefaultButton" parent="Widget.AppCompat.Button">
+        <item name="android:background">@null</item>
+        <item name="android:backgroundTint">@null</item>
+        <item name="android:backgroundTintMode">multiply</item>
+        <item name="android:textAppearance">?android:attr/textAppearanceMedium</item>
+    </style>
+</resources>

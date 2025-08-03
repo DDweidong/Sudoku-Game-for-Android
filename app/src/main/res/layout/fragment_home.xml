@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"> <!-- 确保内容填满整个屏幕 -->
+
+    <!-- ScrollView 只能有一个直接子元素 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="15dp"
+        android:paddingBottom="80dp"
+        android:background="#F5F5F5">
+
+    <!-- 标题部分 -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="5dp"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_marginRight="15dp"
+            android:src="@mipmap/ic_launcher"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="数独游戏"
+            android:textSize="26sp"
+            android:textColor="#333333"/>
+    </LinearLayout>
+
+    <!-- 游戏模式卡片 -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        app:cardBackgroundColor="#FFFFFF"
+        app:cardElevation="2dp"
+        app:cardCornerRadius="8dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="游戏模式:"
+                android:textSize="18sp"
+                android:textColor="#666666"/>
+
+            <!-- 模式按钮 -->
+            <TextView
+                android:id="@+id/btn_single"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="10dp"
+                android:text="单人模式"
+                android:textSize="16sp"
+                android:gravity="center"
+                android:background="@drawable/button_selector"
+                android:clickable="true"
+                android:focusable="true"
+                android:textColor="@drawable/text_color_selector"/>
+
+            <TextView
+                android:id="@+id/btn_online"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="10dp"
+                android:text="网络对局"
+                android:textSize="16sp"
+                android:gravity="center"
+                android:background="@drawable/button_selector"
+                android:clickable="true"
+                android:focusable="true"
+                android:textColor="@drawable/text_color_selector"/>
+
+            <TextView
+                android:id="@+id/btn_bluetooth"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="10dp"
+                android:text="蓝牙对局"
+                android:textSize="16sp"
+                android:gravity="center"
+                android:background="@drawable/button_selector"
+                android:clickable="true"
+                android:focusable="true"
+                android:textColor="@drawable/text_color_selector"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- 游戏难度卡片 -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        app:cardBackgroundColor="#FFFFFF"
+        app:cardElevation="2dp"
+        app:cardCornerRadius="8dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="游戏难度:"
+                android:textSize="18sp"
+                android:textColor="#666666"/>
+
+            <!-- 难度按钮 -->
+            <TextView
+                android:id="@+id/btn_easy"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="10dp"
+                android:text="简单"
+                android:textSize="16sp"
+                android:gravity="center"
+                android:background="@drawable/button_selector"
+                android:clickable="true"
+                android:focusable="true"
+                android:textColor="@drawable/text_color_selector"/>
+
+            <TextView
+                android:id="@+id/btn_medium"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="10dp"
+                android:text="普通"
+                android:textSize="16sp"
+                android:gravity="center"
+                android:background="@drawable/button_selector"
+                android:clickable="true"
+                android:focusable="true"
+                android:textColor="@drawable/text_color_selector"/>
+
+            <TextView
+                android:id="@+id/btn_hard"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="10dp"
+                android:text="困难"
+                android:textSize="16sp"
+                android:gravity="center"
+                android:background="@drawable/button_selector"
+                android:clickable="true"
+                android:focusable="true"
+                android:textColor="@drawable/text_color_selector"/>
+
+            <TextView
+                android:id="@+id/btn_veryhard"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="10dp"
+                android:text="非常难"
+                android:textSize="16sp"
+                android:gravity="center"
+                android:background="@drawable/button_selector"
+                android:clickable="true"
+                android:focusable="true"
+                android:textColor="@drawable/text_color_selector"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- 开始游戏按钮 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="5dp"
+            android:gravity="center_horizontal">
+
+            <Button
+                android:id="@+id/btn_start"
+                android:layout_width="240dp"
+                android:layout_height="50dp"
+                android:layout_marginTop="9dp"
+                android:layout_marginBottom="10dp"
+                android:text="开始游戏"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/rounded_button_blue_solid"
+                android:textSize="16sp"/>
+        </LinearLayout>
+    </LinearLayout>
+    </ScrollView>

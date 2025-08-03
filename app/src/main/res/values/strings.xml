@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">数独游戏</string>
+    <string name="hint_nickname">输入新昵称</string>
+    <!-- 排行榜无障碍描述 -->
+    <string name="ranking_tabs_description">排行榜分类：总数榜和速度榜</string>
+    <string name="ranking_sub_tabs_description">速度榜难度分类：简单榜、普通榜、困难榜、特难榜</string>
+    <string name="ranking_list_description">玩家排行榜列表，包含排名、昵称和值</string>
+    <string name="no_data">暂无成绩</string>
+    <string name="total_ranking_tab">总数榜</string>
+    <string name="speed_ranking_tab">速度榜</string>
+    <string name="simple_ranking_tab">简单榜</string>
+    <string name="normal_ranking_tab">普通榜</string>
+    <string name="hard_ranking_tab">困难榜</string>
+    <string name="extreme_ranking_tab">特难榜</string>
+</resources>
